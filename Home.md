@@ -17,7 +17,7 @@
 [状態効果について](https://github.com/konohairoha/SweetMagic-1.19/wiki/%E8%BF%BD%E5%8A%A0%E3%81%95%E3%82%8C%E3%82%8B%E7%8A%B6%E6%85%8B%E5%8A%B9%E6%9E%9C)
 
 # 追加されるエンチャント
-記載中
+[エンチャント効果について](https://github.com/konohairoha/SweetMagic-1.19/wiki/%E3%82%A8%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%88%E5%8A%B9%E6%9E%9C)
 
 # チュートリアル
 [チュートリアルについて](https://github.com/konohairoha/SweetMagic-1.19/wiki/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)
